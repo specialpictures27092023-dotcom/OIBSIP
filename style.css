@@ -1,0 +1,236 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ================= FIXED HEADER ================= */
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 80px;
+    width: 100%;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    border-bottom: 1px solid #e5e5e5;
+    z-index: 1000;
+}
+
+/* HEADER SPACE FIX */
+#header-space {
+    height: 80px;
+}
+
+/* LOGO */
+#logo img {
+    height: 40px;
+    cursor: pointer;
+}
+
+/* NAV */
+#nav {
+    display: flex;
+    gap: 20px;
+}
+
+#nav span {
+    font-size: 15px;
+    cursor: pointer;
+    position: relative;
+}
+
+/* NAV HOVER */
+#nav span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #0176d3;
+    transition: 0.3s;
+}
+
+#nav span:hover::after {
+    width: 100%;
+}
+
+/* CONTACT */
+#contact {
+    margin-left: auto;
+    text-align: right;
+    font-size: 13px;
+}
+
+/* ICONS */
+.icon {
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon:hover {
+    color: #0176d3;
+    transform: scale(1.1);
+}
+
+/* LOGIN */
+#login {
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#login:hover {
+    color: #0176d3;
+}
+
+/* TRY BUTTON */
+#try {
+    background-color: #0176d3;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#try:hover {
+    background-color: #015fa8;
+}
+
+/* ================= STRIP ================= */
+#strip {
+    background-color: #0b5cab;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* ================= HERO ================= */
+#content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 80px;
+    gap: 50px;
+}
+
+/* LEFT */
+#left {
+    width: 50%;
+}
+
+#left h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+#left p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* BUTTONS */
+#buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.primary {
+    background-color: #0176d3;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary:hover {
+    background-color: #015fa8;
+}
+
+.secondary {
+    background-color: white;
+    color: #0176d3;
+    border: 2px solid #0176d3;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.secondary:hover {
+    background-color: #0176d3;
+    color: white;
+}
+
+/* RIGHT */
+#right {
+    width: 50%;
+}
+
+/* VIDEO */
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* IFRAME */
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* BOTTOM HEADING */
+#bottom-heading {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+#bottom-heading h2 {
+    font-size: 32px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    #nav, #contact {
+        display: none;
+    }
+
+    #content {
+        flex-direction: column;
+        padding: 40px 30px;
+    }
+
+    #left, #right {
+        width: 100%;
+    }
+
+    #left h1 {
+        font-size: 32px;
+    }
+}
